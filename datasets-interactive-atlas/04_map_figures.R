@@ -50,7 +50,7 @@ future.period <- 2041:2060
 ## downloable from https://github.com/IPCC-WG1/Atlas/tree/devel/notebooks/auxiliary-material
 coast.dir <- "auxiliary-material/WORLD_coastline.shp"
 ## downloable from https://github.com/IPCC-WG1/Atlas/tree/devel/reference-regions
-regions.dir <- "../reference-regions/IPCC-WGI-reference-regions-v4.geojson"
+regions.dir <- "../reference-regions/WGI-reference-regions-v4/IPCC-WGI-reference-regions-v4.geojson"
 # Source directory where the NcMLs (those created by script3_ensemble_building.R) are located
 source.dir <- ""
 # Output directory to save the .rda object of the computed deltas and to export the pdf of the figure

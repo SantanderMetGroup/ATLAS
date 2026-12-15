@@ -14,7 +14,7 @@
 #
 # Monsoons
 #
-izipfile="../monsoons_shapefile.zip"
+izipfile="../monsoons/monsoons_shapefile.zip"
 tempdir="/tmp/monsoons/"
 unzip ${izipfile} -d ${tempdir}
 ifile="${tempdir}"
@@ -25,7 +25,7 @@ ogr2ogr -f "GeoJSON" ${ofile}  ${ifile}
 #
 # Small islands
 #
-izipfile="../small-islands_shapefile.zip"
+izipfile="../small-islands-v1/small-islands_shapefile.zip"
 tempdir="/tmp/small_islands/"
 unzip ${izipfile} -d ${tempdir}
 ifile="${tempdir}"

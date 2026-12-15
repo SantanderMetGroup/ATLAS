@@ -29,7 +29,7 @@ vari <- "tas" # NetCDF variable name (usually, vari = var)
 #
 # 2. Load regions
 #
-regions <- get(load("../../reference-regions/IPCC-WGI-reference-regions-v4_R.rda"))
+regions <- get(load("../../reference-regions/WGI-reference-regions-v4/IPCC-WGI-reference-regions-v4_R.rda"))
 # Organize regions as a list (i.e. each polygon/region is a slot of the list) 
 region.list <- as(regions, "SpatialPolygons")
 ind <- 1:length(region.list)
@@ -43,7 +43,7 @@ for (i in 1:length(region.list)) proj4string(region.list[[i]]) <- proj4string(re
 #
 resolution.degrees <- switch(project, "CMIP5" = 2, "CMIP6" = 1)
 maskname <- sprintf("land_sea_mask_%ddegree.nc4", resolution.degrees)
-landsea <- loadGridData(paste0("../../reference-grids/", maskname), var = "sftlf")
+landsea <- loadGridData(paste0("../../reference-grids/medium-low-resolution-masks/", maskname), var = "sftlf")
 attr(landsea$xyCoords, "projection") <- proj4string(regions)
 mask <- list(
   landsea = binaryGrid(landsea, condition = "GT", threshold = -1, values = c(NA, 1)), # All in

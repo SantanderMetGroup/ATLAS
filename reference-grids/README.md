@@ -4,7 +4,7 @@ Several reference grids (with 0.5&deg; 1&deg;, and 2&deg; spatial resolution) ar
 * land sea masks: `land_sea_mask_*.nc4`
 * mountain ranges masks: `mountain_ranges_mask_*.nc4`
 
-A Jupyter notebook illustrating a simple example of their use in R is provided in [notebooks](./notebooks).
+A Jupyter notebook illustrating a simple example of their use in R is provided in [notebooks](../notebooks).
 The figure below represents these masks for the 0.5&deg;, 1&deg;, and 2&deg; resolutions.
 
 <p align="center">

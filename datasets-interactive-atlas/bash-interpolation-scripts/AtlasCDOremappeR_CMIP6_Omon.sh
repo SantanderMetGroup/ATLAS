@@ -10,7 +10,7 @@
 # Title: Interpolation of montlhy CMIP6 ocean data
 # Description:
 #   AtlasCDOremappeR_CMIP6_Omon.sh interpolates montlhy CMIP6 ocean data (variables siconc, ph,
-#   and tos) to the common 1-degree-resolution grid (./reference-grids/land_sea_mask_1degree_binary.nc4).  
+#   and tos) to the common 1-degree-resolution grid (./reference-grids/medium-low-resolution-masks/land_sea_mask_1degree_binary.nc4).  
 #   To run the script:
 #  	 
 #  	    source AtlasCDOremappeR_CMIP6_Omon.sh <variable_name>
@@ -23,7 +23,7 @@
 #   	The Climate Data Operator (CDO) software is used for the interpolation.
 #
 #   	2 files needed tp run the interpolation:
-#     		1. destination_mask - for CMIP6_Omon data ./reference-grids/land_sea_mask_1degree.nc4 was used
+#     		1. destination_mask - for CMIP6_Omon data ./reference-grids/medium-low-resolution-masks/land_sea_mask_1degree.nc4 was used
 #     		2. source_file - a CMPI6_Omon netcdf file to be interpolated
 #
 #  	Conservative interpolation workflow:
@@ -39,8 +39,8 @@
 #	using distance-weighted average remapping (remapdis) in order to get the data on the regular grid and to lose as less information as possible.
 #   	
 #	Files used for this step:
-#     		1. destination_mask_05 - ./reference-grids/land_sea_mask_05degree.nc4
-#     		2. destination_mask_1  - ./reference-grids/land_sea_mask_1degree.nc4
+#     		1. destination_mask_05 - ./reference-grids/medium-low-resolution-masks/land_sea_mask_05degree.nc4
+#     		2. destination_mask_1  - ./reference-grids/medium-low-resolution-masks/land_sea_mask_1degree.nc4
 #     		3. source_file - a CMPI6_Omon netcdf file to be interpolated
 #
 #  	Alternative interpolation procedure:
@@ -54,7 +54,7 @@
 #   NOTE:
 #   The script also performs (optionaly) final masking of the interpolated data to a
 #   common land-sea mask. If performed, the full path to the common land-sea mask needs to be provided by a user.  
-#   In Atlas for the final masking ./reference-grids/land_sea_mask_1degree.nc4 was used as the common land-sea mask.
+#   In Atlas for the final masking ./reference-grids/medium-low-resolution-masks/land_sea_mask_1degree.nc4 was used as the common land-sea mask.
 # Author: J. Milovac
 
 # Activate all the necesary libraries to run the script (new version of cdo, nco, netcdf)
