@@ -7,3 +7,5 @@ ATLAS.Rproj
 .ipynb_checkpoints
 ignore
 Atlas.Rproj
+.claude/
+CLAUDE.local.md
